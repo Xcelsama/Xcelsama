@@ -1,9 +1,10 @@
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px" height="25px">, I'm Excel Amadi</h1>
+<h1 align="center">Excel Amadi</h1>
+<h3 align="center">Full-stack developer &amp; creative · Port Harcourt, Nigeria</h3>
 
 <p align="center">
-  <a href="https://github.com/Xcelsama">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&color=0E75B6&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%26+Graphic+Designer;Next.js+%7C+Supabase+%7C+Tailwind;Building+Stitchly+%7C+Sharpening+React;Open+to+internships%2C+mentorship+%26+jobs" alt="Typing intro" />
-  </a>
+  <a href="https://xcelsama.is-a.dev/projects.html">Web projects</a> ·
+  <a href="https://xcelsama.is-a.dev/creative.html">Creative work</a> ·
+  <a href="https://xcelsama.is-a.dev/files/Excel-Amadi-CV.pdf">View my CV</a>
 </p>
 
 <p align="center">
@@ -14,61 +15,47 @@
   <a href="https://hub.xerj.org/contributors/Xcelsama"><img src="https://hub.xerj.org/contributors/Xcelsama/badge.svg" alt="XERJ Corpus Hub contributor" /></a>
 </p>
 
-Full-stack developer and graphic designer from Port Harcourt, Nigeria. I build web apps with **Next.js, Supabase and Tailwind**: file tools, galleries, interactive anatomy resources and websites for real businesses. I also run a tech community and lead its volunteer team.
+I’m **Excel Hephzibah Amadi**, online as **Xcelsama**. I build web apps, design packaging and campaign graphics, and edit photos and short videos. For Chitu-Ka Foods, I designed the Farina Swallow packaging in three sizes and built the [website](https://ckf-farina-swallow.vercel.app/) where customers can order it.
 
-**B.Sc. Anatomy student, University of Port Harcourt (UNIPORT)**
+I’m in my second year of **B.Sc. Anatomy at the University of Port Harcourt**. I wanted to go from finding a structure on a 3D model to testing myself on it, so I built [Absolute Anatomy](https://3datlas.online/).
 
----
+## Creative work
 
-## Currently
+<p align="center">
+  <a href="https://xcelsama.is-a.dev/work/farina.html"><img height="164" src="https://xcelsama.is-a.dev/images/canva/farina-1kg.webp" alt="Farina Swallow packaging for Chitu-Ka Foods" /></a>
+  <a href="https://xcelsama.is-a.dev/work/teal-and-orange.html"><img height="164" src="https://xcelsama.is-a.dev/images/edits/teal-and-orange.webp" alt="Teal and orange portrait edit in Lightroom" /></a>
+  <a href="https://xcelsama.is-a.dev/work/asson-christmas.html"><img height="164" src="https://xcelsama.is-a.dev/images/canva/ivory.webp" alt="ASSON Christmas greeting in ivory and gold" /></a>
+</p>
 
-- Building the **Stitchly** frontend (Next.js, React, TypeScript, Tailwind) with a team of three: a drag-and-drop clothing design editor that exports print-ready files. My part is the editor panels and the export flow.
-- Doing the **Oasis Infobyte (OIBSIP)** Web Development Internship (November to December 2026).
-- Doing the **CodeOrbit Tech** Full Stack Development Internship (November 2026).
-- Building **[Absolute Anatomy](https://absolutee-anatomyy.vercel.app/)**, a free 3D anatomy atlas (work in progress).
-- Sharpening my **JavaScript** and **React** skills.
-- Open to **internships, mentorship, job opportunities**, collaborations and freelance web projects.
+- **Graphic design.** I lead media and publicity for the ASSON UNIPORT Legislative Council, where I design official portraits and campaign graphics.
+- **Photo editing and code.** I built [Excel’s Gallery](https://excels-gallery.vercel.app/gallery) so you can slide between an original photo and my Lightroom edit.
+- **Short-form video.** I’m learning how pacing and sound shape a story. In my [Glory Reign 2027 edit](https://xcelsama.is-a.dev/creative.html#video), I used a speaker’s voice to connect a search for how to start the year with a black-and-white montage.
 
-## About me
+## Selected software
 
-- **Excel Hephzibah Amadi**, online as **Xcelsama** ("Master of Excellence").
-- Founder of **Tech-X**, a WhatsApp tech channel with 4,000+ followers, and leader of its volunteer team.
-- Active member of **Salvation Ministries Home of Success**, serving on the Media Team (photo editing and live-stream production).
+| Project | What I built | Code |
+| --- | --- | --- |
+| [Absolute Anatomy](https://3datlas.online/) | A free 3D anatomy atlas for web and Android with quizzes, flashcards and locally saved progress. | [Android](https://github.com/Xcelsama/Absolute_Anatomy) |
+| [Excel’s Gallery](https://excels-gallery.vercel.app/gallery) | A Next.js photo gallery with a private Supabase publishing studio and interactive comparisons. | [Source](https://github.com/Xcelsama/excels-gallery) |
+| [AnyFile Viewer](https://any-file-opener-ten.vercel.app/) | An on-device viewer for documents and media with text editing and a hex view for unfamiliar formats. | [Source](https://github.com/Xcelsama/Any-file-opener) |
+| [mypai](https://mypai-web.vercel.app/) | A self-hosted WhatsApp study assistant with class reminders, spaced repetition and an AI tutor. | [Source](https://github.com/Xcelsama/mypai-public) |
+| [Dock](https://xcelsama.is-a.dev/projects.html#dock) | A cross-device clipboard for text and files. Temporary items expire unless you save them. | [Source](https://github.com/Xcelsama/dock) |
+| [Salvation Ministries Registry](https://xcelsama.is-a.dev/projects.html#registry) | An attendance and visitor follow-up tool with role-based access, filters and CSV exports. | Private |
 
-## Ask me about
+Explore [X-Ray Mirror](https://github.com/Xcelsama/Absolute-Anatomy-extension), [Anatomy Notebook](https://github.com/Xcelsama/med-notes), [AnyFile Compressor](https://github.com/Xcelsama/anyfile-compressor), [Lens OCR](https://github.com/Xcelsama/lens-ocr) and [more projects](https://xcelsama.is-a.dev/projects.html).
 
-- Responsive UIs with HTML, CSS, Tailwind and Bootstrap
-- Next.js apps: pages, routing and deploying on Vercel
-- Supabase: authentication, database and storage
-- Connecting a frontend to a backend and moving data between them
-- Client-side tools and PWAs that run without a server
-- Websites and web systems for real businesses
-- Turning anatomy into interactive web tools
-- Graphic design: posters, flyers and visuals for events and brands
-- Growing a tech community and leading a volunteer team
+## Teams and community
 
----
+- **[Nexora](https://xcelsama.is-a.dev/projects.html#nexora)** · I led frontend development for a booking platform, building a shared design system and a search interface with an itinerary.
+- **[Stitchly](https://xcelsama.is-a.dev/projects.html#stitchly)** · I worked on a three-person frontend team at Code the Earth. I built the clothing editor’s layers, resources and properties panels and contributed to print export.
+- **[Tech-X](https://whatsapp.com/channel/0029Va9wmuz8F2pGIURwmo0m)** · I founded this WhatsApp channel and lead a volunteer team sharing technology lessons, polls and news with 4,000+ followers.
+- **Salvation Ministries** · I’m a media team member working towards joining the Creative Squad. I previously used vMix to restream services at my former branch. I can also use OBS Studio for restreaming.
 
-## Featured projects
-
-| Project | What it is | Links |
-|---|---|---|
-| **Stitchly** | Drag-and-drop clothing design editor with print-ready export. I build the editor panels and export flow (Next.js, React, TypeScript, Tailwind). | Team project in progress |
-| **Absolute Anatomy** | Free 3D anatomy atlas, work in progress. | [Live](https://absolutee-anatomyy.vercel.app/) |
-| **SMHOS Church Registry** | Church registry and attendance system with role-based access (Next.js, Supabase). | |
-| **AnyFile Viewer** | Opens 317+ file types in the browser, shipped as a PWA/APK. Runs client-side. | [Live](https://any-file-opener-ten.vercel.app/) · [GitHub](https://github.com/Xcelsama/Any-file-opener) |
-| **AnyFile Compressor** | Squoosh-style compressor and converter for images, video, audio, PDF and docx (Next.js, no backend). | [GitHub](https://github.com/Xcelsama/anyfile-compressor) |
-| **Excel's Gallery** | Personal gallery for my Lightroom before/after edits (Next.js, Supabase, Vercel). | [Live](https://excels-gallery.vercel.app/gallery) · [GitHub](https://github.com/Xcelsama/excels-gallery) |
-| **SoundVault** | Sound-effects library for video editing (Next.js, Vercel). | [Live](https://soundvault-beta-six.vercel.app/login) |
-| **Lens OCR** | OCR tool for extracting text from images. | [GitHub](https://github.com/Xcelsama/lens-ocr) |
-| **Chitu-Ka Foods** | Website rebuild for a food business (Next.js). | [Live](https://ckf-farina-swallow.vercel.app/) |
-| **Dock** | Personal file storage site (Next.js, Vercel). | [GitHub](https://github.com/Xcelsama/dock) |
-
-More projects are on my [portfolio](https://xcelsama.is-a.dev) and in my [repositories](https://github.com/Xcelsama?tab=repositories).
+I’m open to remote development roles, internships and freelance work in web development, design and video editing. [Get in touch](mailto:ms.excel.amadi@gmail.com).
 
 ---
 
-<h3 align="center">Languages & Tools</h3>
+<h3 align="center">Languages &amp; tools</h3>
 <div align="center">
   <table>
     <tr>
@@ -101,7 +88,7 @@ More projects are on my [portfolio](https://xcelsama.is-a.dev) and in my [reposi
         <img src="canva.png" width="48" height="48" alt="Canva" />
       </td>
       <td align="center" valign="top">
-        <h4>Video & Live Production</h4>
+        <h4>Video editing &amp; restreaming</h4>
         <img src="capcut.png" width="48" height="48" alt="CapCut" />
         &nbsp;
         <img src="https://cdn.simpleicons.org/obsstudio/8b949e" width="48" height="48" alt="OBS Studio" />
@@ -126,13 +113,9 @@ More projects are on my [portfolio](https://xcelsama.is-a.dev) and in my [reposi
 <h3 align="center">GitHub Stats</h3>
 
 <div align="center">
-  <div align="center">
 
 ![GitHub Streak](https://v0-git-hub-streak-score-card-phi.vercel.app/api/card-with-avatar?username=Xcelsama&theme=%7B%22backgroundColor%22%3A%22%231a1b27%22%2C%22textColor%22%3A%22%23ffffff%22%2C%22accentColor%22%3A%22%2300d4aa%22%2C%22borderColor%22%3A%22%2330363d%22%2C%22waterColor%22%3A%22%2300d4aa%22%2C%22streakColor%22%3A%22%23ff6b6b%22%7D)
 
-<img src="https://github-stats-extended.vercel.app/api?username=Xcelsama&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=dark_github" alt="GitHub Streak" />
+<img src="https://github-stats-extended.vercel.app/api?username=Xcelsama&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=dark_github" alt="GitHub statistics" />
 
-</div>
-
-  
 </div>
