@@ -1,64 +1,66 @@
 <p align="center">
-  <a href="https://xcelsama.is-a.dev/"><img src="https://raw.githubusercontent.com/Xcelsama/Xcelsama/7bb0c1d41de3313e1f50c07b8395d02530f04296/xcelsama.svg" width="100%" alt="Excel Amadi · Full-Stack Developer &amp; Creative · Port Harcourt, Nigeria" /></a>
+  <a href="https://xcelsama.is-a.dev/"><img src="after-hours.svg" alt="Hi, I’m Excel Amadi · Full-Stack Developer &amp; Creative" width="100%" /></a>
 </p>
-<p align="center">
-  <a href="https://xcelsama.is-a.dev/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://xcelsama.is-a.dev/files/Excel-Hephzibah-Amadi-CV.pdf">CV</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/excel-hephzibah-amadi-5733b4298">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:ms.excel.amadi@gmail.com">Email</a>
-</p>
-
-I build web apps with **TypeScript, React, Next.js and Node.js**, from responsive interfaces to APIs and databases. My creative work spans graphic design, photo editing and short-form video.
-
-## Try something I built
-
-| [Absolute Anatomy](https://3datlas.online/) | [AnyFile Viewer](https://any-file-opener-ten.vercel.app/) |
-| :--- | :--- |
-| [![Open the 3D anatomy atlas](https://xcelsama.is-a.dev/images/shots/atlas.webp)](https://3datlas.online/) | [![Open the on-device file viewer](https://xcelsama.is-a.dev/images/shots/open.webp)](https://any-file-opener-ten.vercel.app/) |
-| Rotate a 3D model, explore 2,300+ structures and test yourself. [Android](https://github.com/Xcelsama/Absolute_Anatomy) | Preview a file or edit code without uploading it. [Source](https://github.com/Xcelsama/Any-file-opener) |
-
-<details>
-<summary><strong>🦴 Quick quiz</strong> · Which has more bones, a hand or a foot?</summary>
-
-**The hand wins by one.** A typical adult hand has 27 bones, including the wrist. A foot has 26.
-
-I study Anatomy at the University of Port Harcourt. [Explore the difference in 3D →](https://3datlas.online/)
-
-</details>
-
-### More projects
-
-- **[Dock](https://github.com/Xcelsama/dock)** · Copy on your phone, pick it up on your laptop. Redis handles temporary items, Supabase stores saved files and WebRTC transfers files directly.
-- **[mypai](https://github.com/Xcelsama/mypai-public)** · A self-hosted study assistant that sends class reminders and quizzes you in WhatsApp.
-- **[Excel’s Gallery](https://excels-gallery.vercel.app/gallery)** · Drag a slider to compare my Lightroom edits with the originals. [Source](https://github.com/Xcelsama/excels-gallery)
-
-[Explore all projects →](https://xcelsama.is-a.dev/projects.html)
-
-## My toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs" width="310" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS and Three.js" />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase,redis,docker" width="310" alt="Node.js, Express, PostgreSQL, Supabase, Redis and Docker" />
+  <a href="https://xcelsama.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-Visit-2865DB?style=flat" alt="Portfolio" /></a>
+  <a href="https://xcelsama.is-a.dev/files/Excel-Hephzibah-Amadi-CV.pdf"><img src="https://img.shields.io/badge/CV-Download-6750C7?style=flat" alt="Download CV" /></a>
+  <a href="https://www.linkedin.com/in/excel-hephzibah-amadi-5733b4298"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat" alt="LinkedIn" /></a>
+  <a href="mailto:ms.excel.amadi@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-C44969?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Email Excel" /></a>
 </p>
 
-<details>
-<summary><strong>Team projects and community</strong></summary>
+I’m **Xcelsama** from Port Harcourt, Nigeria. I build web apps from the interface down to the API and database. On the [creative side](https://xcelsama.is-a.dev/creative.html), I design graphics, edit photos and cut short videos.
 
-- **[Nexora](https://xcelsama.is-a.dev/projects.html#nexora)** · Led frontend development for a booking platform. I built the shared design system and the search and itinerary interface.
-- **[Stitchly](https://xcelsama.is-a.dev/projects.html#stitchly)** · Built the layers, properties and resources panels for a clothing editor and helped implement PDF, PNG and SVG export.
-- **[Tech-X](https://whatsapp.com/channel/0029Va9wmuz8F2pGIURwmo0m)** · Founder.
+- 🦴 I study **Anatomy at the University of Port Harcourt**. That explains the bones in my repos.
+- 🛠️ I’m working on **Absolute Anatomy**, turning the 3D models I study into quizzes I can practise with.
+- 💬 Ask me about **Next.js, Supabase** or how often I come back to the first Lightroom edit.
+- 📱 Founder of [Tech-X](https://whatsapp.com/channel/0029Va9wmuz8F2pGIURwmo0m). On match days, I’m cheering for Manchester City.
+
+## Things I’ve built
+
+| Project | Try it out |
+| --- | --- |
+| [**Absolute Anatomy**](https://3datlas.online/) | Rotate a 3D model, pick a structure and quiz yourself. [Android](https://github.com/Xcelsama/Absolute_Anatomy) |
+| [**Excel’s Gallery**](https://excels-gallery.vercel.app/gallery) | Drag the slider to compare my original photos with their Lightroom edits. [Code](https://github.com/Xcelsama/excels-gallery) |
+| [**AnyFile Viewer**](https://any-file-opener-ten.vercel.app/) | Preview documents or inspect raw bytes without uploading your file. [Code](https://github.com/Xcelsama/Any-file-opener) |
+| [**Dock**](https://github.com/Xcelsama/dock) | Move text and files between devices. Save the items you want to keep. |
+| [**mypai**](https://mypai-web.vercel.app/) | Get class reminders and spaced repetition reviews in WhatsApp. [Code](https://github.com/Xcelsama/mypai-public) |
+
+<details>
+<summary><strong>Team projects and more experiments</strong></summary>
+
+- [Nexora](https://xcelsama.is-a.dev/projects.html#nexora) · I led frontend development and built the design system and booking search interface.
+- [Stitchly](https://xcelsama.is-a.dev/projects.html#stitchly) · I built the clothing editor’s layers, resources and properties panels and helped with print export.
+- [X-Ray Mirror](https://github.com/Xcelsama/Absolute-Anatomy-extension) · [Anatomy Notebook](https://github.com/Xcelsama/med-notes) · [Lens OCR](https://github.com/Xcelsama/lens-ocr) · [All projects](https://xcelsama.is-a.dev/projects.html)
 
 </details>
 
-<details>
-<summary><strong>Design and media tools</strong></summary>
+## Languages &amp; tools
 
-I use Photoshop, Canva, Lightroom and CapCut. I also work with vMix and OBS Studio.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,html,css,vue,vite" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Three.js, HTML, CSS, Vue and Vite" width="438" /><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase,mongodb,redis,git,docker,linux,vercel" alt="Node.js, Express, PostgreSQL, Supabase, MongoDB, Redis, Git, Docker, Linux and Vercel" width="438" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ps,ai" alt="Photoshop and Illustrator" width="82" />
+  <img src="lightroom.png" alt="Lightroom" width="38" /> <img src="canva.png" alt="Canva" width="38" /> <img src="picsart.png" alt="PicsArt" width="38" /> <img src="capcut.png" alt="CapCut" width="38" /> <img src="vmix.png" alt="vMix" width="38" />
+  <img src="https://cdn.simpleicons.org/obsstudio/8b949e" alt="OBS Studio" width="38" />
+</p>
 
-[See my creative work →](https://xcelsama.is-a.dev/creative.html)
+## GitHub stats
 
-</details>
+<p align="center">
+  <img src="https://v0-git-hub-streak-score-card-phi.vercel.app/api/card-with-avatar?username=Xcelsama&amp;theme=%7B%22backgroundColor%22%3A%22%231a1b27%22%2C%22textColor%22%3A%22%23ffffff%22%2C%22accentColor%22%3A%22%2300d4aa%22%2C%22borderColor%22%3A%22%2330363d%22%2C%22waterColor%22%3A%22%2300d4aa%22%2C%22streakColor%22%3A%22%23ff6b6b%22%7D" alt="Xcelsama’s contribution streak" width="560" />
+</p>
 
----
+<h3 align="center">Say hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" alt="👋" width="24" /></h3>
 
-**Open to remote roles, internships and freelance projects.** [Let’s talk →](mailto:ms.excel.amadi@gmail.com)
+<p align="center">Open to remote roles, internships and freelance work.</p>
+
+<p align="center">
+  <a href="mailto:ms.excel.amadi@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0e75b6?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://twitter.com/xcelsama_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/xcel_sama"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.tiktok.com/@xcel_sama"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" /></a>
+  <a href="https://linktr.ee/xcelsama"><img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&amp;logo=linktree&amp;logoColor=white" alt="Linktree" /></a>
+</p>
