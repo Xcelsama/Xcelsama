@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://xcelsama.is-a.dev/"><img src="https://raw.githubusercontent.com/Xcelsama/Xcelsama/main/xcelsama.svg?v=creative" width="100%" alt="Excel Amadi · Full-Stack Developer &amp; Creative · Port Harcourt, Nigeria" /></a>
+  <a href="https://xcelsama.is-a.dev/"><img src="https://raw.githubusercontent.com/Xcelsama/Xcelsama/7bb0c1d41de3313e1f50c07b8395d02530f04296/xcelsama.svg" width="100%" alt="Excel Amadi · Full-Stack Developer &amp; Creative · Port Harcourt, Nigeria" /></a>
 </p>
 <p align="center">
   <a href="https://xcelsama.is-a.dev/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
