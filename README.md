@@ -1,41 +1,64 @@
-<h1 align="center">Excel Amadi</h1>
-<p align="center"><strong>Full-Stack Developer</strong> · Port Harcourt, Nigeria</p>
-
 <p align="center">
-  <a href="https://xcelsama.is-a.dev/">Portfolio</a> ·
-  <a href="https://xcelsama.is-a.dev/files/Excel-Amadi-CV.pdf">CV</a> ·
-  <a href="https://www.linkedin.com/in/excel-hephzibah-amadi-5733b4298">LinkedIn</a> ·
+  <a href="https://xcelsama.is-a.dev/"><img src="xcelsama.svg" width="100%" alt="Excel Amadi · Full-Stack Developer &amp; Graphic Designer · Port Harcourt, Nigeria" /></a>
+</p>
+<p align="center">
+  <a href="https://xcelsama.is-a.dev/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://xcelsama.is-a.dev/files/Excel-Hephzibah-Amadi-CV.pdf">CV</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/excel-hephzibah-amadi-5733b4298">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:ms.excel.amadi@gmail.com">Email</a>
 </p>
 
-I build web applications with **TypeScript, React, Next.js and Node.js**. My work spans interactive 3D interfaces, backend APIs and tools that process files on your device.
+I build web apps with **TypeScript, React, Next.js and Node.js**, from responsive interfaces to APIs and databases. I also design visual identities, packaging and campaign graphics.
 
-I study Anatomy at the University of Port Harcourt. I built [Absolute Anatomy](https://3datlas.online/) because I wanted to find a structure in 3D, read about it and test myself without switching apps.
+## Try something I built
 
-## Selected projects
+| [Absolute Anatomy](https://3datlas.online/) | [AnyFile Viewer](https://any-file-opener-ten.vercel.app/) |
+| :--- | :--- |
+| [![Open the 3D anatomy atlas](https://xcelsama.is-a.dev/images/shots/atlas.webp)](https://3datlas.online/) | [![Open the on-device file viewer](https://xcelsama.is-a.dev/images/shots/open.webp)](https://any-file-opener-ten.vercel.app/) |
+| Rotate a 3D model, explore 2,300+ structures and test yourself. [Android](https://github.com/Xcelsama/Absolute_Anatomy) | Preview a file or edit code without uploading it. [Source](https://github.com/Xcelsama/Any-file-opener) |
 
-| Project | How it works |
-| --- | --- |
-| **[Absolute Anatomy](https://3datlas.online/)** · [Android](https://github.com/Xcelsama/Absolute_Anatomy) | Explore 2,300+ structures in a Three.js atlas. The Android app includes offline quizzes and flashcards. |
-| **[Dock](https://github.com/Xcelsama/dock)** | A cross-device clipboard. I used Redis for temporary items, Supabase for saved files and WebRTC for direct transfers. |
-| **[AnyFile Viewer](https://any-file-opener-ten.vercel.app/)** · [Source](https://github.com/Xcelsama/Any-file-opener) | Preview documents and edit code locally. I used CodeMirror for editing and Capacitor to bring the app to Android. |
-| **[mypai](https://github.com/Xcelsama/mypai-public)** | A self-hosted Node.js assistant that schedules class reminders and spaced-repetition reviews in WhatsApp. |
-| **[Excel’s Gallery](https://excels-gallery.vercel.app/gallery)** · [Source](https://github.com/Xcelsama/excels-gallery) | A Next.js photo gallery with before-and-after comparisons. Supabase Auth and PostgreSQL policies control publishing access. |
+<details>
+<summary><strong>🦴 Quick quiz</strong> · Which has more bones, a hand or a foot?</summary>
 
-[Explore more projects →](https://xcelsama.is-a.dev/projects.html)
+**The hand wins by one.** A typical adult hand has 27 bones, including the wrist. A foot has 26.
 
-## Team experience
+I study Anatomy at the University of Port Harcourt. [Explore the difference in 3D →](https://3datlas.online/)
 
-- **[Nexora](https://xcelsama.is-a.dev/projects.html#nexora) · Frontend Lead** — Built the shared design system and a search interface that lets customers plan multiple bookings in one itinerary.
-- **[Stitchly](https://xcelsama.is-a.dev/projects.html#stitchly) · Frontend Developer** — Built the layers, properties and resources panels for a clothing design editor and helped implement PDF, PNG and SVG export.
+</details>
 
-## Tech stack
+### More projects
 
-- **Frontend** · TypeScript, JavaScript, React, Next.js, Tailwind CSS, Three.js
-- **Backend and data** · Node.js, Express, REST APIs, PostgreSQL, Supabase, Redis
-- **Delivery** · Git, CI/CD, Docker, Linux, Vercel, Cloudflare
-- **Media tools** · vMix, OBS Studio
+- **[Dock](https://github.com/Xcelsama/dock)** · Copy on your phone, pick it up on your laptop. Redis handles temporary items, Supabase stores saved files and WebRTC transfers files directly.
+- **[mypai](https://github.com/Xcelsama/mypai-public)** · A self-hosted study assistant that sends class reminders and quizzes you in WhatsApp.
+- **[Excel’s Gallery](https://excels-gallery.vercel.app/gallery)** · Drag a slider to compare my Lightroom edits with the originals. [Source](https://github.com/Xcelsama/excels-gallery)
 
-I founded [Tech-X](https://whatsapp.com/channel/0029Va9wmuz8F2pGIURwmo0m), where I lead a volunteer team sharing practical technology lessons with 4,000+ followers. I’m a media team member at Salvation Ministries. My [creative work](https://xcelsama.is-a.dev/creative.html) includes design and photo editing.
+[Explore all projects →](https://xcelsama.is-a.dev/projects.html)
 
-**Open to remote development roles, internships and freelance projects.** [Get in touch](mailto:ms.excel.amadi@gmail.com)
+## My toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs" width="310" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS and Three.js" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase,redis,docker" width="310" alt="Node.js, Express, PostgreSQL, Supabase, Redis and Docker" />
+</p>
+
+<details>
+<summary><strong>Team projects and community</strong></summary>
+
+- **[Nexora](https://xcelsama.is-a.dev/projects.html#nexora)** · Led frontend development for a booking platform. I built the shared design system and the search and itinerary interface.
+- **[Stitchly](https://xcelsama.is-a.dev/projects.html#stitchly)** · Built the layers, properties and resources panels for a clothing editor and helped implement PDF, PNG and SVG export.
+- **[Tech-X](https://whatsapp.com/channel/0029Va9wmuz8F2pGIURwmo0m)** · Founder.
+
+</details>
+
+<details>
+<summary><strong>Design and media tools</strong></summary>
+
+I use Photoshop, Canva, Lightroom and CapCut. I also work with vMix and OBS Studio.
+
+[See my creative work →](https://xcelsama.is-a.dev/creative.html)
+
+</details>
+
+---
+
+**Open to remote roles, internships and freelance projects.** [Let’s talk →](mailto:ms.excel.amadi@gmail.com)
