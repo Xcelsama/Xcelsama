@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://xcelsama.is-a.dev/"><img src="xcelsama.svg" width="100%" alt="Excel Amadi · Full-Stack Developer &amp; Graphic Designer · Port Harcourt, Nigeria" /></a>
+  <a href="https://xcelsama.is-a.dev/"><img src="xcelsama.svg" width="100%" alt="Excel Amadi · Full-Stack Developer &amp; Creative · Port Harcourt, Nigeria" /></a>
 </p>
 <p align="center">
   <a href="https://xcelsama.is-a.dev/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
@@ -8,7 +8,7 @@
   <a href="mailto:ms.excel.amadi@gmail.com">Email</a>
 </p>
 
-I build web apps with **TypeScript, React, Next.js and Node.js**, from responsive interfaces to APIs and databases. I also design visual identities, packaging and campaign graphics.
+I build web apps with **TypeScript, React, Next.js and Node.js**, from responsive interfaces to APIs and databases. My creative work spans graphic design, photo editing and short-form video.
 
 ## Try something I built
 
